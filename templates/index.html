@@ -1,8 +1,11 @@
 {% load static %}
+{% load django_bootstrap5 %}
 <!DOCTYPE html>
 <html lang="ru">
 <head>
+  {% bootstrap_css %}
   <meta charset="UTF-8">
+  <link href="{% static 'css/main.css' %}" rel="stylesheet">
   {% block css %}{% endblock %}
   <title>{% block title %}Template{% endblock %}</title>
 </head>
@@ -12,6 +15,9 @@
     {% block main %}{% endblock %}
   </main>
   {% include "parts/footer.html"%}
+  <script src="{% static 'jquery/jquery.js' %}"></script>
+  {% bootstrap_javascript %}
+  <script src="{% static 'js/main.js' %}"></script>
   {% block js %}{% endblock %}
 </body>
 </html>

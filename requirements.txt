@@ -1,5 +1,7 @@
 asgiref==3.13.0
 Django==6.1.4
+django-bootstrap5==26.4
+django-static-jquery3==6.3.7.2
 pillow==13.0.0
 psycopg==3.3.9
 psycopg-binary==3.3.9
